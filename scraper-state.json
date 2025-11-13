@@ -1,0 +1,16 @@
+{
+  "sites": [
+    "https://www.eurekalert.org/news-releases/browse",
+    "https://www.scmp.com/",
+    "https://www.science.org",
+    "https://www.aljazeera.com",
+    "https://www.nature.com",
+    "https://www.apnews.com/politics",
+    "https://www.apnews.com/science",
+    "https://www.aljazeera.com/tag/science-and-technology/",
+    "https://www.scmp.com/tech?module=oneline_menu_section_int&pgtype=homepage",
+    "https://www.npr.org/sections/science/",
+    "https://www.npr.org/"
+  ],
+  "morningQuery": "Find tech news, biology, medicine, molecular biology, and political developments"
+}
